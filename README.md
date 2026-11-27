@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/cover-16x9.jpg" alt="compound-engineering — Portable AI-powered development tools for any coding agent. Workflow orchestration, TDD pipelines, code review" width="100%" />
+</p>
+
 # Compound Engineering
 
 > Portable AI-powered development tools for any coding agent.
